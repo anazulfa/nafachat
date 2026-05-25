@@ -1,0 +1,24 @@
+{
+  "name": "daxtr-consolidation-bot",
+  "version": "1.0.0",
+  "description": "DAxtro Financial Consolidation Telegram Bot with Gemini AI Engine",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "googleapis": "^171.4.0",
+    "node-telegram-bot-api": "^0.64.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

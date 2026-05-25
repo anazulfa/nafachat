@@ -1,0 +1,890 @@
+{
+  "lrMismatches": [
+    {
+      "code": "P002",
+      "nama": "Instalasi dan Maintenance (Garansi)",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 75300000,
+      "row": 8,
+      "col": "E"
+    },
+    {
+      "code": "P002",
+      "nama": "Instalasi dan Maintenance (Garansi)",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 6960000,
+      "row": 8,
+      "col": "G"
+    },
+    {
+      "code": "P003",
+      "nama": "Sparepart & Maintenance (Non Garansi)",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 45500000,
+      "row": 9,
+      "col": "E"
+    },
+    {
+      "code": "P004",
+      "nama": "Sparepart",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 67844105,
+      "row": 9,
+      "col": "E"
+    },
+    {
+      "code": "P004",
+      "nama": "Sparepart",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 532934,
+      "row": 9,
+      "col": "G"
+    },
+    {
+      "code": "H004",
+      "nama": "HPP Lain-lain",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 1200000,
+      "row": 17,
+      "col": "E"
+    },
+    {
+      "code": "H004",
+      "nama": "HPP Lain-lain",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 431612981,
+      "row": 17,
+      "col": "G"
+    },
+    {
+      "code": "H005",
+      "nama": "Biaya Import",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 17518531,
+      "row": 18,
+      "col": "G"
+    },
+    {
+      "code": "H006",
+      "nama": "Pengiriman & Pengangkutan Mesin",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 38265500,
+      "row": 19,
+      "col": "G"
+    },
+    {
+      "code": "O001",
+      "nama": "Gaji",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 263250053,
+      "row": 26,
+      "col": "E"
+    },
+    {
+      "code": "O001",
+      "nama": "Gaji",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 264697413,
+      "row": 26,
+      "col": "G"
+    },
+    {
+      "code": "O002",
+      "nama": "BPJS Kesehatan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 5561899,
+      "row": 27,
+      "col": "E"
+    },
+    {
+      "code": "O002",
+      "nama": "BPJS Kesehatan",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 5631843,
+      "row": 27,
+      "col": "G"
+    },
+    {
+      "code": "O003",
+      "nama": "BPJS Ketenagakerjaan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 829966,
+      "row": 28,
+      "col": "E"
+    },
+    {
+      "code": "O003",
+      "nama": "BPJS Ketenagakerjaan",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 897467,
+      "row": 28,
+      "col": "G"
+    },
+    {
+      "code": "O004",
+      "nama": "Insentive",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 36253975,
+      "row": 29,
+      "col": "E"
+    },
+    {
+      "code": "O004",
+      "nama": "Insentive",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 50660000,
+      "row": 29,
+      "col": "G"
+    },
+    {
+      "code": "O005",
+      "nama": "Jaminan Hari Tua 3,7%",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 8760876,
+      "row": 30,
+      "col": "E"
+    },
+    {
+      "code": "O005",
+      "nama": "Jaminan Hari Tua 3,7%",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 9473140,
+      "row": 30,
+      "col": "G"
+    },
+    {
+      "code": "O007",
+      "nama": "Bonus",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 60000000,
+      "row": 32,
+      "col": "E"
+    },
+    {
+      "code": "O008",
+      "nama": "Sewa",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 6250000,
+      "row": 34,
+      "col": "E"
+    },
+    {
+      "code": "O009",
+      "nama": "Telepon & Internet",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 1887852,
+      "row": 35,
+      "col": "E"
+    },
+    {
+      "code": "O009",
+      "nama": "Telepon & Internet",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 2536862,
+      "row": 35,
+      "col": "G"
+    },
+    {
+      "code": "O010",
+      "nama": "Listrik & Air",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 4729981,
+      "row": 36,
+      "col": "E"
+    },
+    {
+      "code": "O010",
+      "nama": "Listrik & Air",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 4627663,
+      "row": 36,
+      "col": "G"
+    },
+    {
+      "code": "O011",
+      "nama": "Biaya Pengiriman Dokumen",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 720857,
+      "row": 37,
+      "col": "G"
+    },
+    {
+      "code": "O012",
+      "nama": "Beban Perjalanan Dinas Management",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 6854635,
+      "row": 38,
+      "col": "E"
+    },
+    {
+      "code": "O012",
+      "nama": "Beban Perjalanan Dinas Management",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 6285729,
+      "row": 38,
+      "col": "G"
+    },
+    {
+      "code": "O013",
+      "nama": "Beban Perjalanan Dinas Sales",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 9118543,
+      "row": 39,
+      "col": "E"
+    },
+    {
+      "code": "O013",
+      "nama": "Beban Perjalanan Dinas Sales",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 10968009,
+      "row": 39,
+      "col": "G"
+    },
+    {
+      "code": "O014",
+      "nama": "Beban Perjalanan Dinas Teknisi",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 13505678,
+      "row": 40,
+      "col": "E"
+    },
+    {
+      "code": "O014",
+      "nama": "Beban Perjalanan Dinas Teknisi",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 31256722,
+      "row": 40,
+      "col": "G"
+    },
+    {
+      "code": "O015",
+      "nama": "Rumah Tangga Kantor",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 40926944,
+      "row": 41,
+      "col": "E"
+    },
+    {
+      "code": "O015",
+      "nama": "Rumah Tangga Kantor",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 81919692,
+      "row": 41,
+      "col": "G"
+    },
+    {
+      "code": "O017",
+      "nama": "Sistem Teknologi Informasi",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 3644177,
+      "row": 46,
+      "col": "E"
+    },
+    {
+      "code": "O017",
+      "nama": "Sistem Teknologi Informasi",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 6443848,
+      "row": 46,
+      "col": "G"
+    },
+    {
+      "code": "O018",
+      "nama": "Training",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 944300,
+      "row": 47,
+      "col": "E"
+    },
+    {
+      "code": "O019",
+      "nama": "Beban Digital Marketing",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 20601230,
+      "row": 48,
+      "col": "G"
+    },
+    {
+      "code": "O020",
+      "nama": "Pemeliharaan Kantor",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 10968675,
+      "row": 51,
+      "col": "E"
+    },
+    {
+      "code": "O020",
+      "nama": "Pemeliharaan Kantor",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 30000000,
+      "row": 51,
+      "col": "G"
+    },
+    {
+      "code": "O021",
+      "nama": "Pemeliharaan Kendaraan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 3530000,
+      "row": 52,
+      "col": "E"
+    },
+    {
+      "code": "O021",
+      "nama": "Pemeliharaan Kendaraan",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 4640000,
+      "row": 52,
+      "col": "G"
+    },
+    {
+      "code": "O022",
+      "nama": "Pemeliharaan Peralatan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 314604.33,
+      "row": 53,
+      "col": "E"
+    },
+    {
+      "code": "O023",
+      "nama": "Beban Penyusutan Gedung",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 6166666.67,
+      "row": 54,
+      "col": "E"
+    },
+    {
+      "code": "O023",
+      "nama": "Beban Penyusutan Gedung",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 6166666.67,
+      "row": 54,
+      "col": "G"
+    },
+    {
+      "code": "O024",
+      "nama": "Penyusutan Kantor",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 3453633.02,
+      "row": 55,
+      "col": "E"
+    },
+    {
+      "code": "O024",
+      "nama": "Penyusutan Kantor",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 3288997.61,
+      "row": 55,
+      "col": "G"
+    },
+    {
+      "code": "O025",
+      "nama": "Penyusutan Mesin & Peralatan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 4292640.83,
+      "row": 56,
+      "col": "E"
+    },
+    {
+      "code": "O025",
+      "nama": "Penyusutan Mesin & Peralatan",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 4292640.83,
+      "row": 56,
+      "col": "G"
+    },
+    {
+      "code": "O026",
+      "nama": "Penyusutan Kendaraan",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 25542696.78,
+      "row": 57,
+      "col": "E"
+    },
+    {
+      "code": "O026",
+      "nama": "Penyusutan Kendaraan",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 25542696.78,
+      "row": 57,
+      "col": "G"
+    },
+    {
+      "code": "O027",
+      "nama": "Pajak Lainnya",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 376500,
+      "row": 58,
+      "col": "E"
+    },
+    {
+      "code": "O029",
+      "nama": "Beban Adm Lainnya",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 2500,
+      "row": 50,
+      "col": "G"
+    },
+    {
+      "code": "N003",
+      "nama": "Pendapatan Jasa Giro",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 128390.73,
+      "row": 70,
+      "col": "E"
+    },
+    {
+      "code": "N003",
+      "nama": "Pendapatan Jasa Giro",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 11836.66,
+      "row": 70,
+      "col": "G"
+    },
+    {
+      "code": "N004",
+      "nama": "Pendapatan Bunga Deposito",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 121868.91,
+      "row": 71,
+      "col": "G"
+    },
+    {
+      "code": "B001",
+      "nama": "Pajak Jasa Giro",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 537.6,
+      "row": 74,
+      "col": "E"
+    },
+    {
+      "code": "B001",
+      "nama": "Pajak Jasa Giro",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 335.36,
+      "row": 74,
+      "col": "G"
+    },
+    {
+      "code": "B002",
+      "nama": "Adm dan Pajak Bank",
+      "month": "Januari",
+      "sheetVal": 0,
+      "consVal": 119973.89,
+      "row": 75,
+      "col": "E"
+    },
+    {
+      "code": "B002",
+      "nama": "Adm dan Pajak Bank",
+      "month": "Februari",
+      "sheetVal": 0,
+      "consVal": 172031.87,
+      "row": 75,
+      "col": "G"
+    }
+  ],
+  "nrMismatches": [
+    {
+      "code": "AL001",
+      "nama": "Kas Besar",
+      "sheetVal": 0,
+      "consVal": 3577101526.08,
+      "row": 9,
+      "col": "Y"
+    },
+    {
+      "code": "AL002",
+      "nama": "Kas Kecil",
+      "sheetVal": 0,
+      "consVal": 7112,
+      "row": 10,
+      "col": "Y"
+    },
+    {
+      "code": "AL003",
+      "nama": "Mandiri IDR",
+      "sheetVal": 0,
+      "consVal": 437575890.3,
+      "row": 11,
+      "col": "Y"
+    },
+    {
+      "code": "AL004",
+      "nama": "Deposito",
+      "sheetVal": 0,
+      "consVal": 6337830250,
+      "row": 12,
+      "col": "Y"
+    },
+    {
+      "code": "AL005",
+      "nama": "Tabungan Arthaya",
+      "sheetVal": 0,
+      "consVal": 257463098,
+      "row": 13,
+      "col": "Y"
+    },
+    {
+      "code": "AL008",
+      "nama": "Panin IDR",
+      "sheetVal": 0,
+      "consVal": 1048760.91,
+      "row": 16,
+      "col": "Y"
+    },
+    {
+      "code": "AL009",
+      "nama": "Piutang Dagang",
+      "sheetVal": 0,
+      "consVal": 1175737432,
+      "row": 20,
+      "col": "Y"
+    },
+    {
+      "code": "AL010",
+      "nama": "Persediaan Barang",
+      "sheetVal": 0,
+      "consVal": 2151789690.7,
+      "row": 24,
+      "col": "Y"
+    },
+    {
+      "code": "AL011",
+      "nama": "Piutang Karyawan",
+      "sheetVal": 0,
+      "consVal": 302269099,
+      "row": 28,
+      "col": "Y"
+    },
+    {
+      "code": "AL012",
+      "nama": "Piutang Lainnya",
+      "sheetVal": 0,
+      "consVal": 3599755232.5,
+      "row": 29,
+      "col": "Y"
+    },
+    {
+      "code": "AL013",
+      "nama": "Sewa Dibayar Dimuka",
+      "sheetVal": 0,
+      "consVal": 266947707,
+      "row": 30,
+      "col": "Y"
+    },
+    {
+      "code": "AL014",
+      "nama": "Uang Muka Pembelian",
+      "sheetVal": 0,
+      "consVal": 7891793448.49,
+      "row": 31,
+      "col": "Y"
+    },
+    {
+      "code": "AL015",
+      "nama": "Beban Dibayar Muka",
+      "sheetVal": 0,
+      "consVal": 2631695027.6,
+      "row": 32,
+      "col": "Y"
+    },
+    {
+      "code": "AL016",
+      "nama": "PPN Masukan",
+      "sheetVal": 0,
+      "consVal": 2882620921,
+      "row": 33,
+      "col": "Y"
+    },
+    {
+      "code": "AL017",
+      "nama": "PPh Pasal 22 Dibayar Dimuka",
+      "sheetVal": 0,
+      "consVal": 763078140,
+      "row": 34,
+      "col": "Y"
+    },
+    {
+      "code": "AL018",
+      "nama": "PPh Pasal 25 Dibayar Dimuka",
+      "sheetVal": 0,
+      "consVal": 94389664,
+      "row": 35,
+      "col": "Y"
+    },
+    {
+      "code": "AL019",
+      "nama": "PPh Pasal 23 Dibayar Dimuka",
+      "sheetVal": 0,
+      "consVal": 1905446,
+      "row": 36,
+      "col": "Y"
+    },
+    {
+      "code": "AL020",
+      "nama": "Beban Dibayar Dimuka Pihak Ketiga",
+      "sheetVal": 0,
+      "consVal": 2741907938.3900003,
+      "row": 37,
+      "col": "Y"
+    },
+    {
+      "code": "AT001",
+      "nama": "Gedung",
+      "sheetVal": 0,
+      "consVal": 740000000,
+      "row": 43,
+      "col": "Y"
+    },
+    {
+      "code": "AT002",
+      "nama": "Inventaris Kantor",
+      "sheetVal": 0,
+      "consVal": 298042743,
+      "row": 44,
+      "col": "Y"
+    },
+    {
+      "code": "AT003",
+      "nama": "Inventaris Mesin & Peralatan",
+      "sheetVal": 0,
+      "consVal": 386824692,
+      "row": 45,
+      "col": "Y"
+    },
+    {
+      "code": "AT004",
+      "nama": "Inventaris Kendaraan",
+      "sheetVal": 0,
+      "consVal": 1270437590,
+      "row": 46,
+      "col": "Y"
+    },
+    {
+      "code": "AT006",
+      "nama": "Ak. Peny Kantor",
+      "sheetVal": 0,
+      "consVal": -228345543.19666702,
+      "row": 51,
+      "col": "Y"
+    },
+    {
+      "code": "AT007",
+      "nama": "Ak. Peny Mesin & Peralatan",
+      "sheetVal": 0,
+      "consVal": -146206262.136667,
+      "row": 52,
+      "col": "Y"
+    },
+    {
+      "code": "AT008",
+      "nama": "Ak. Peny Kendaraan",
+      "sheetVal": 0,
+      "consVal": -242716406.67,
+      "row": 53,
+      "col": "Y"
+    },
+    {
+      "code": "LJ002",
+      "nama": "Utang Gaji",
+      "sheetVal": 0,
+      "consVal": 108712184,
+      "row": 69,
+      "col": "Y"
+    },
+    {
+      "code": "LJ003",
+      "nama": "Utang Pihak Ke 3",
+      "sheetVal": 0,
+      "consVal": 178528473,
+      "row": 70,
+      "col": "Y"
+    },
+    {
+      "code": "LJ004",
+      "nama": "Utang Operasional",
+      "sheetVal": 0,
+      "consVal": 150849337.56,
+      "row": 71,
+      "col": "Y"
+    },
+    {
+      "code": "LJ005",
+      "nama": "Utang Insentive",
+      "sheetVal": 0,
+      "consVal": 7206000,
+      "row": 72,
+      "col": "Y"
+    },
+    {
+      "code": "LJ006",
+      "nama": "Utang Lain-Lain",
+      "sheetVal": 0,
+      "consVal": 3765811903.88,
+      "row": 73,
+      "col": "Y"
+    },
+    {
+      "code": "LJ007",
+      "nama": "Utang PPh Pasal 23",
+      "sheetVal": 0,
+      "consVal": -3143223,
+      "row": 74,
+      "col": "Y"
+    },
+    {
+      "code": "LJ008",
+      "nama": "Utang PPh Pasal 21",
+      "sheetVal": 0,
+      "consVal": 52168036,
+      "row": 75,
+      "col": "Y"
+    },
+    {
+      "code": "LJ010",
+      "nama": "Utang PPh Pasal 4 (2)",
+      "sheetVal": 0,
+      "consVal": -2740000,
+      "row": 77,
+      "col": "Y"
+    },
+    {
+      "code": "LJ011",
+      "nama": "PPN Keluaran",
+      "sheetVal": 0,
+      "consVal": 2335823089.64,
+      "row": 33,
+      "col": "Y"
+    },
+    {
+      "code": "LJ012",
+      "nama": "Uang Muka Penjualan",
+      "sheetVal": 0,
+      "consVal": 24410447559,
+      "row": 79,
+      "col": "Y"
+    },
+    {
+      "code": "LJ013",
+      "nama": "Utang Leasing",
+      "sheetVal": 0,
+      "consVal": 201621122,
+      "row": 80,
+      "col": "Y"
+    },
+    {
+      "code": "E001",
+      "nama": "Modal PT. Maesa Cipta Corporindo",
+      "sheetVal": 0,
+      "consVal": 900000000,
+      "row": 90,
+      "col": "Y"
+    },
+    {
+      "code": "E002",
+      "nama": "Modal Bobby Wibowo",
+      "sheetVal": 0,
+      "consVal": 644500000,
+      "row": 91,
+      "col": "Y"
+    },
+    {
+      "code": "E003",
+      "nama": "Modal Anik Primawati",
+      "sheetVal": 0,
+      "consVal": 5500000,
+      "row": 92,
+      "col": "Y"
+    },
+    {
+      "code": "E005",
+      "nama": "Laba Rugi Ditahan",
+      "sheetVal": 0,
+      "consVal": 3573543395.38,
+      "row": 95,
+      "col": "Y"
+    },
+    {
+      "code": "E006",
+      "nama": "Laba Ditahan",
+      "sheetVal": 0,
+      "consVal": 6051002893.523659,
+      "row": 95,
+      "col": "Y"
+    },
+    {
+      "code": "E007",
+      "nama": "Equitas Saldo Awal",
+      "sheetVal": 0,
+      "consVal": 3162837.520837,
+      "row": 97,
+      "col": "Y"
+    },
+    {
+      "code": "E008",
+      "nama": "Laba Tahun Ini",
+      "sheetVal": 0,
+      "consVal": -471237352.03000003,
+      "row": 98,
+      "col": "Y"
+    }
+  ]
+}
